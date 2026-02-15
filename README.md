@@ -1,2 +1,9 @@
 # my-first-project
-This is my first project repository. I will store my project files and track version history here.
+import datetime
+
+years = int(input("Travel how many years into future? "))
+
+now = datetime.datetime.now()
+future = now.replace(year=now.year + years)
+
+print("You arrived at:", future)
